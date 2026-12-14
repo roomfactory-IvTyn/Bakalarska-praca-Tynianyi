@@ -4,7 +4,6 @@ WebAssembly vs JavaScript pri výpočtových algoritmoch v automatizácii
 Bakalárska práca: Analýza možností využitia WebAssembly pri realizácii výpočtových algoritmov v aplikáciách pre automatizáciu
 Stav: pracovná verzia, 14. 12. 2026
 
-[overiť] = záznam treba pred finálnou bibliografiou skontrolovať (autori, názov, publikácia, rok).
 Typ zdroja: paper = recenzovaná alebo arXiv publikácia, doc = oficiálna dokumentácia alebo špecifikácia, blog = inžiniersky blog, code = repozitár alebo nástroj.
 
 
