@@ -1,0 +1,94 @@
+ZOZNAM LITERATÚRY = TYNIANYI Ivan
+WebAssembly vs JavaScript pri výpočtových algoritmoch v automatizácii
+
+Bakalárska práca: Analýza možností využitia WebAssembly pri realizácii výpočtových algoritmov v aplikáciách pre automatizáciu
+Stav: pracovná verzia, 14. 12. 2026
+
+[overiť] = záznam treba pred finálnou bibliografiou skontrolovať (autori, názov, publikácia, rok).
+Typ zdroja: paper = recenzovaná alebo arXiv publikácia, doc = oficiálna dokumentácia alebo špecifikácia, blog = inžiniersky blog, code = repozitár alebo nástroj.
+
+
+1. VÝKON WEBASSEMBLY A JAVASCRIPTU
+
+1. [paper] Haas, A. et al.: Bringing the Web up to Speed with WebAssembly. PLDI 2017.
+   https://doi.org/10.1145/3062341.3062363
+   Základná práca o návrhu WebAssembly; porovnanie s asm.js a natívnym kódom.
+
+2. [paper] Jangda, A., Powers, B., Berger, E. D., Guha, A.: Not So Fast: Analyzing the Performance of WebAssembly vs. Native Code. USENIX ATC 2019.
+   https://www.usenix.org/conference/atc19/presentation/jangda
+   Rozsiahle meranie; Wasm je v priemere pomalší ako natívny kód; príčiny rozdielu.
+
+3. [paper] Yan, Y., Tu, T., Zhao, L., Zhou, Y., Wang, W.: Understanding the Performance of WebAssembly Applications. ACM IMC 2021, s. 533-549.
+   https://doi.org/10.1145/3487552.3487827
+   Wasm vs JS pri rôznych optimalizáciách, vstupoch, prehliadačoch a zariadeniach.
+
+4. [paper] Wang, W.: Empowering Web Applications with WebAssembly: Are We There Yet? [overiť: publikácia a rok]
+   https://par.nsf.gov/servlets/purl/10312863
+   Čas výpočtu a pamäť pri viacerých veľkostiach vstupu; najbližšie plánovanej metodike.
+
+5. [paper] Zhang, Y., Liu, M., Wang, H., Ma, Y., Huang, G., Liu, X.: Research on WebAssembly Runtimes: A Survey. ACM TOSEM, 2025.
+   https://doi.org/10.1145/3714465
+   Prehľadová práca vrátane testovacích sád a metód merania.
+
+6. [paper] He, N. et al.: The Promise and Pitfalls of WebAssembly: Perspectives from the Industry. FSE 2025 Industry Track.
+   https://arxiv.org/abs/2503.21240
+   Aktuálny pohľad priemyslu na prínosy a problémy WebAssembly.
+
+
+2. NUMERICKÉ TESTY A PID REGULÁCIA V PREHLIADAČI
+
+8. [code] Ostrich benchmark suite (Sable Lab, McGill University).
+   https://www.sable.mcgill.ca/mclab/projects/ostrich/
+   Numerické programy v C a JS; vhodná predloha pre výber testovacích úloh.
+
+9. [code] PIDTuner: PWA na ladenie PID regulátorov, WebAssembly vo Web Workeri.
+   https://github.com/pidtuner/pidtuner.github.io
+   Priamo k téme: PID spolu s Wasm vo webovej aplikácii.
+
+10. [paper] Putra, S. S., Rizki, M. N., Rahman, A.: Web-Based Virtual Lab for DC Motor Control: Implementing RK4 and Anti-Windup PID Strategies. [overiť: časopis, rok]
+    https://ojs.unimal.ac.id/mjmst/article/download/25474/10457
+    Model motora v čistom JS s RK4 a diskrétnym PID; základ pre porovnanie s JS časťou.
+
+
+3. ROZHRANIE JS-WASM A KOMPILÁCIA
+
+11. [blog] Clark, L.: What makes WebAssembly fast? Mozilla Hacks, 2017.
+    https://hacks.mozilla.org/2017/02/what-makes-webassembly-fast/
+
+12. [blog] Clark, L.: Calls between JavaScript and WebAssembly are finally fast. Mozilla Hacks, 2018.
+    https://hacks.mozilla.org/2018/10/calls-between-javascript-and-webassembly-are-finally-fast-🎉/
+    Cena volaní medzi JS a Wasm; dôležité pre návrh merania.
+
+13. [doc] Tím V8: Liftoff: a new baseline compiler for WebAssembly in V8.
+    https://v8.dev/blog/liftoff
+    Viacúrovňová kompilácia (Liftoff a TurboFan); vysvetľuje efekt zahrievania.
+
+
+4. METODIKA MERANIA
+
+14. [paper] Barrett, E., Bolz-Tereick, C. F., Killick, R., Mount, S., Tratt, L.: Virtual Machine Warmup Blows Hot and Cold. OOPSLA 2017. [overiť: autori, publikácia]
+    https://arxiv.org/abs/1602.00602
+    Zahrievanie JIT nie je vždy také, ako sa predpokladá; dôležité pre meranie času v JS.
+
+
+15. [paper] Kalibera, T., Jones, R.: Rigorous Benchmarking in Reasonable Time. ISMM 2013. [overiť]
+    Koľko opakovaní a spustení je potrebných.
+
+
+5. WEBASSEMBLY V PRIEMYSELNEJ AUTOMATIZÁCII
+
+16. [paper] Nakakaze, O., Koren, I., Brillowski, F., Klamma, R.: Adaptive retrofitting for industrial machines: utilizing WebAssembly and peer-to-peer connectivity on the edge. World Wide Web, 2024.
+    https://doi.org/10.1007/s11280-024-01237-8
+
+17. [paper] Seidler, M., Krause, A.: Extending Lifetime of Embedded Systems by WebAssembly-based Functional Extensions Including Drivers. arXiv:2503.07553, 2025.
+    https://arxiv.org/abs/2503.07553
+    Kontext PLC a priemyselnej automatizácie.
+
+
+6. ŠPECIFIKÁCIA A TEÓRIA
+
+18. [doc] W3C: WebAssembly Core Specification.
+    https://webassembly.github.io/spec/
+
+
+
